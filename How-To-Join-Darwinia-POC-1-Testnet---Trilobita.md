@@ -123,7 +123,7 @@ wss://trilobita.darwinia.network/
 
 
 
-点击确认之后，继续去**Chainstate**查看状态。**Chain state -> staking -> bonded**，选择上一步的操作账户（tribolita_stash），如果成功的话就会出现刚才填入的controller账户，失败的话就会显示<empty>.
+点击确认之后，继续去**Chainstate**查看状态。**Chain state -> staking -> bonded**，选择上一步的操作账户（tribolita_stash），如果成功的话就会出现刚才填入的controller账户，失败的话就会显示`<empty>`.
 
 ![image-20190702133943126](https://hammerwang-1255810360.cos.ap-chengdu.myqcloud.com/2019-07-02-65726.jpg)
 
@@ -157,7 +157,7 @@ wss://trilobita.darwinia.network/
 
 ![image-20190702141225014](https://hammerwang-1255810360.cos.ap-chengdu.myqcloud.com/2019-07-02-065727.jpg)
 
-这时去**Chain state -> session -> nextKeyFor**查看，参数输入tribolita, 如果结果不是<empty>就说明绑定成功：
+这时去**Chain state -> session -> nextKeyFor**查看，参数输入tribolita, 如果结果不是`<empty>`就说明绑定成功：
 
 ![image-20190702142009719](https://hammerwang-1255810360.cos.ap-chengdu.myqcloud.com/2019-07-02-65735.jpg)
 
