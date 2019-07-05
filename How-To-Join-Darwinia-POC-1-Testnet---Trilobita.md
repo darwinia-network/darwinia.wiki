@@ -8,6 +8,10 @@
 >
 > 普通用户可以跳过第4章节，推荐关注倒数第二章：有趣的事情
 
+### NOTES
+ :heavy_exclamation_mark: IMPORTANT  :heavy_exclamation_mark: : 目前官方的https://polkadot.js.org/apps 和 还无法完全兼容darwinia network底层版本，并不能网页事件显示来判断操作是否成功；在查询KTON余额时会出现意外白屏的现象。在darwinia钱包推出之前，为了减少给大家带来额外的负担， 大家可以要求管理人员发放KTON。
+
+
 ### TIPS
 
 在官方网页中遇到**Submit Transaction**无法点击的情况，可以切换左侧的toolbar的tab，就OK了。
