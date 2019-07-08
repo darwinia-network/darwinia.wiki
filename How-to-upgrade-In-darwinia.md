@@ -6,7 +6,7 @@
 
 ## 0. 为什么要升级
 
-官网浏览器polkadot.js.org/app升级之后，升级了链状态的读取前缀，和当前trilobita无法兼容，为了方便新加入的测试节点进行链上交易和查询，因此进行本次升级。
+**方便新用户查询链上状态**。 官网浏览器polkadot.js.org/app升级之后，升级了链状态的读取前缀，和当前trilobita无法兼容。目前所有用户均无法查询kton的余额，为了方便新加入的测试节点进行链上交易和查询，因此进行本次升级。
 
 
 
@@ -20,7 +20,7 @@
 
 升级过程很简单，如下：
 
-1. 下载最新版对应操作系统的可执行文件（下载地址：https://github.com/darwinia-network/darwinia/releases/tag/v0.2），并解压缩。
+1. 下载最新版对应操作系统的可执行文件（下载地址：https://github.com/darwinia-network/darwinia/releases/tag/v0.2 ），并解压缩。
 
 2. kill当前的darwinia进程
 
@@ -78,3 +78,18 @@ This is a bug. Please report it at:
 ## 4. 不升级会分叉么
 
 不升级也不会分叉，但是会增加漏块的几率。
+
+
+
+## 5. 升级之后的问题
+
+由于KTON的存储前缀发生了改变，所以之前deposit过KTON的用户，KTON余额清零。不过并不影响已经成为验证人的节点用户，因为staking部分的bonded数量依然没有发生改变。因此并不影响已经成为验证人的节点。
+
+想要`bond_extra`的节点可以手动重新kton -> deposit获取kton之后，再进行。
+
+
+
+## 6. 写在最后
+
+I know it's an ugly hacking, considering the test-net will be cleared after about 1 week and upgraded to poc1-final version, 😝
+
