@@ -44,11 +44,11 @@
    --ws-external 
    ```
 
-   参数说明：
+   参数说明（老节点和之前输入相同的命令就可以）：
 
    ```bash
    base-path: 保存链数据的地址
-   key: 之前已经绑定过的sessionkey 
+   key: 之前已经绑定过的sessionkey的私钥或者助记词字符串
    port: p2p端口
    validator： 成为验证人
    name： 在telemetry中显示的名字，随便写一个
