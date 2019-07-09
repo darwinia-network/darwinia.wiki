@@ -20,7 +20,7 @@
 
 升级过程很简单，如下：
 
-1. 下载最新版对应操作系统的可执行文件（下载地址：https://github.com/darwinia-network/darwinia/releases/tag/v0.2.1 ），并解压缩。 (目前还未上传，请耐心等待一下下~)
+1. 下载最新版对应操作系统的可执行文件（下载地址：https://github.com/darwinia-network/darwinia/releases/tag/v0.2.1 ）
 
 2. kill当前的darwinia进程
 
