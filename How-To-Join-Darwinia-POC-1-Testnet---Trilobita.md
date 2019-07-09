@@ -109,7 +109,7 @@ wss://trilobita.darwinia.network/
 
 右上角会出现该次操作的事件，不过因为波卡官方和substrate之间存在版本不匹配的问题，所以事件确认目前无法使用，需要手动确认状态。等达尔文钱包上线之后，操作会方便很多。
 
-这时，我们需要去手动确认链上状态，在deposit之后，系统会锁定用户的这部分RING，并且增发出KTON给用户。我们在**Chain state**界面中选择 **ktonBalances -> freeBalance**，选择需要查看的账户，点击左右侧的蓝色+号，即会出现该账户的KTON余额：
+这时，我们需要去手动确认链上状态，在deposit之后，系统会锁定用户的这部分RING，并且增发出KTON给用户。我们在**Chain state**界面中选择 **kton -> freeBalance**，选择需要查看的账户，点击左右侧的蓝色+号，即会出现该账户的KTON余额：
 
 ![image-20190702132728772](https://hammerwang-1255810360.cos.ap-chengdu.myqcloud.com/2019-07-02-065732.jpg)
 
