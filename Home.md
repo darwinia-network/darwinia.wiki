@@ -9,3 +9,6 @@
 ### 如何加入「三叶虫」测试网：
 [How to join Darwinia POC-1 Testnet Trilobita](https://github.com/darwinia-network/darwinia/wiki/How-To-Join-Darwinia-POC-1-Testnet---Trilobita)
 
+### Best Practice for Darwinia Security Review
+
+[Best Practice for Darwinia Security Review](https://github.com/darwinia-network/darwinia/wiki/Best-Practice-for-Darwinia-Security-Review)
