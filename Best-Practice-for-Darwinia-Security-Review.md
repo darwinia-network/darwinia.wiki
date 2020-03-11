@@ -3,3 +3,4 @@ This document is to describe the security concern developer need to take care of
 They can be classified into the following categories:
 + [Imbalance and OnUnbalance](https://github.com/darwinia-network/darwinia/issues/168)
 + [Overflow Checking](https://github.com/darwinia-network/darwinia/issues/315)
++ Unique storage names to pallets
