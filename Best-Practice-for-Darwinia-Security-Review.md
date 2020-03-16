@@ -5,4 +5,6 @@ They can be classified into the following categories:
 + [B.](#overflow_checking) [Overflow Checking](https://github.com/darwinia-network/darwinia/issues/315)
     - 1. Using checked arithmetics instead of direct arithmetics, e.g. [check_add](https://substrate.dev/rustdocs/master/sp_arithmetic/traits/trait.CheckedAdd.html)
     - 2. It the requirement need to use checked mul and max value to give a saturated mul operation over supported types, can use [Saturating](https://substrate.dev/rustdocs/master/sp_arithmetic/traits/trait.Saturating.html)
+    - 3. Refer Substrate's Safe Math document: https://substrate.dev/recipes/3-entrees/safemath.html
+
 + Unique storage names to pallets
