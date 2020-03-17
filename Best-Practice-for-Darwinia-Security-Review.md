@@ -7,7 +7,7 @@ They can be classified into the following categories:
     - 2. It the requirement need to use checked mul and max value to give a saturated mul operation over supported types, can use [Saturating](https://substrate.dev/rustdocs/master/sp_arithmetic/traits/trait.Saturating.html)
     - 3. Refer Substrate's Safe Math document: https://substrate.dev/recipes/3-entrees/safemath.html
 
-+ C.Unique storage names to pallets
++ C. Unique storage names to pallets
 
 + D. [Extrinsics must not cause a panic in runtime logic](https://substrate.dev/docs/en/development/module/execution#executing-extrinsics)
 
@@ -19,6 +19,8 @@ They can be classified into the following categories:
     - [Issue 177](https://github.com/darwinia-network/darwinia/issues/177)
 
     - Example: https://github.com/darwinia-network/darwinia/pull/182
+
+    - There are suggestions to prefix the methods that modify chain state. e.g. [modification method in staking](https://github.com/darwinia-network/darwinia/blob/icefrog/srml/staking/src/lib.rs#L1278)
 
     - https://substrate.dev/docs/en/overview/transaction-lifecycle
 
