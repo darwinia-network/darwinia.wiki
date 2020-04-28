@@ -1,3 +1,11 @@
+Darwinia offchain worker is a offchian module based on [Substrate offchain worker](https://substrate.dev/docs/en/conceptual/core/off-chain-workers).
+
+Darwinia uses a shadow service as a companion external service to serve the data request from offchain worker in node runtime.
+
+This document defines the spec of the shadow service for the offchain worker.
+
+# JSON RPC 
+
 There is a option to fallback the request with json format without codec and reuse most of the current code.
 
 ## Wtihout option, default SCALE encoding
