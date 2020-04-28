@@ -1,6 +1,6 @@
 Darwinia offchain worker is a offchian module based on [Substrate offchain worker](https://substrate.dev/docs/en/conceptual/core/off-chain-workers).
 
-Darwinia uses a shadow service as a companion external service to serve the data request from offchain worker in node runtime.
+Darwinia uses a shadow service as a companion external service to serve the data request from offchain worker located in node runtime.
 
 This document defines the spec of the shadow service for the offchain worker.
 
