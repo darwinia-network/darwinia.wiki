@@ -34,6 +34,13 @@ all value in response encoded by [SCALE Codec](https://substrate.dev/docs/en/con
 ```
 
 ## With option, use current implementation without SCALE encoding
+
+| `params.options.format` | description                          |
+|-------------------------|--------------------------------------|
+| `raw`                   | all number fields just number        |
+| `json`                  | all number fields in `hex`           |
+| `scale`                 | scale codec instead of common fields |
+
 ### Request:
 POST  with `application/json` payload
 ```
