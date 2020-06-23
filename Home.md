@@ -2,6 +2,22 @@
 
 For general user documents, go to https://docs.darwinia.network/
 
-### Best Practice for Darwinia Security Review
+## Best Practices
+
+### Darwinia Security Review
 
 [Best Practice for Darwinia Security Review](https://github.com/darwinia-network/darwinia/wiki/Best-Practice-for-Darwinia-Security-Review)
+
+### How to upgrade in Darwinia
+[How to upgrade in Darwinia](https://github.com/darwinia-network/darwinia/wiki/How-to-upgrade-In-darwinia)
+
+## Spec Documents
+
+### Shadow service
+[Shadow Service](https://github.com/darwinia-network/darwinia/wiki/Darwinia-offchain-worker-shadow-service-spec)
+
+### Ethereum Header MMR
+[Ethereum Header MMR](https://github.com/darwinia-network/darwinia/wiki/Ethereum-Header-MMR-Spec)
+
+### Darwinia Header MMR
+[Darwinia Header MMR](https://github.com/darwinia-network/darwinia/wiki/Darwinia-Header-MMR-Spec)
