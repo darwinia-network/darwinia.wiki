@@ -31,3 +31,7 @@ They can be classified into the following categories:
         - > If you are designing your own modules, you have the responsibility to ensure that invalid extrinsics never panic and never modify module state when returning Err. A correctly implemented module may also secure a bond to penalize malicious parties from submitting invalid extrinsics in the first place (preventing DoS attacks).
 
     - https://substrate.dev/substrate-collectables-workshop/#/1/storing-a-value?id=result
+
++ F. unstable output functions:
+
+    - https://github.com/darwinia-network/darwinia/issues/481
