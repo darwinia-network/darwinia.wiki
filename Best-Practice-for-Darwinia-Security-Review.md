@@ -35,3 +35,5 @@ They can be classified into the following categories:
 + F. unstable output functions:
 
     - https://github.com/darwinia-network/darwinia/issues/481
+
++ G. Do not use Option in StorageIterator, [example](https://github.com/darwinia-network/darwinia-common/commit/05efcb7941c7914bccdb9aa32dfbd20d22b20962#diff-32ce5961608780655bf3e00b2cc07d59R274)
