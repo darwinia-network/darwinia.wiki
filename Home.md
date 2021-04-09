@@ -27,3 +27,6 @@ For general user documents, go to https://docs.darwinia.network/
 
 ### Darwinia Header MMR
 [Darwinia Header MMR](https://github.com/darwinia-network/darwinia/wiki/Darwinia-Header-MMR-Spec)
+
+### Darwinia Bridge Proposal
+[Darwinia Bridge Proposal](https://github.com/darwinia-network/darwinia/wiki/Darwinia-Bridge-Proposal)
