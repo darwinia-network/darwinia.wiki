@@ -17,6 +17,9 @@ For general user documents, go to https://docs.darwinia.network/
 ### How to upgrade in Darwinia
 [How to upgrade in Darwinia](https://github.com/darwinia-network/darwinia/wiki/How-to-upgrade-In-darwinia)
 
+### How to Migrate Pallet to Attribute Macro Style
+[Samples](https://github.com/darwinia-network/darwinia-common/issues/561)
+
 ## Spec Documents
 
 ### Shadow service
