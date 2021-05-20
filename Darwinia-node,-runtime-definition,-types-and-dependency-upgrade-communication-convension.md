@@ -12,3 +12,16 @@ Darwinia Node/Runtime upgrade process and conventions, darwinia.js and types rel
 5. Regarding the reminder method of Release mandatory update and the Runtime delay/schedule reminder method of Crab/Darwinia, an automated tool notification (announcement/email/twitter) is required.
 
 6. Types-related interfaces are mainly located in darwinia.js/types.json and node/primitives.
+
+- darwinia.js: https://github.com/darwinia-network/darwinia.js and https://www.npmjs.com/package/@darwinia/api
+
+- Types:
+  - Darwinia: https://github.com/darwinia-network/darwinia/blob/master/runtime/darwinia/types.json
+
+  - Crab: https://github.com/darwinia-network/darwinia/blob/master/runtime/crab/types.json
+
+  - Pangolin: https://github.com/darwinia-network/darwinia-common/blob/master/bin/node/runtime/pangolin/types.json
+
+- node/primitives: 
+  - Pangolin: https://github.com/darwinia-network/darwinia-common/blob/master/bin/node/primitives/src/lib.rs
+  - Darwinia/Crab: https://github.com/darwinia-network/darwinia/blob/master/primitives/src/lib.rs
