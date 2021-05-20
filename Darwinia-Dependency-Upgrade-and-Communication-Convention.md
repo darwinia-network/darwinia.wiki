@@ -1,4 +1,4 @@
-This document is about Darwinia node/runtime upgrade process and communication conventions, includes node, runtime definition, types, and also include darwinia.js and types related customer developers communication convention and improve proposals.
+This document is about Darwinia node/runtime upgrade process and communication conventions, includes node, runtime definition, types, and also include darwinia.js and @darwinia/api. Following is communication convention and improve proposals for customer/client developers.
 
 1. The Pull Request related to Pangolin/Crab/Darwinia Runtime upgrade involves type modification or client definition (such as SignPayLoad), and its checkList needs to have a Companion PR related to darwinia.js/bridger.
 
