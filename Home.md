@@ -20,6 +20,9 @@ For general user documents, go to https://docs.darwinia.network/
 ### How to Migrate Pallet to Attribute Macro Style
 [Samples](https://github.com/darwinia-network/darwinia-common/issues/561)
 
+### Darwinia Dependency Upgrade and Communication Convention
+[Upgrade and Communication Convention](https://github.com/darwinia-network/darwinia/wiki/Darwinia-Dependency-Upgrade-and-Communication-Convention)
+
 ## Spec Documents
 
 ### Shadow service
