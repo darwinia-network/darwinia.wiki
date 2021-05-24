@@ -11,7 +11,7 @@ They can be classified into the following categories:
 
 + D. [Extrinsics must not cause a panic in runtime logic](https://substrate.dev/docs/en/development/module/execution#executing-extrinsics)
 
-    - e.g. Should avoid using ```unwrap()``` in runtime calls, Refer [Issue #153](https://github.com/darwinia-network/darwinia/issues/153)
+    - e.g. Should avoid using ```unwrap()``` and ```assert!``` etc. in runtime calls, Refer [Issue #153](https://github.com/darwinia-network/darwinia/issues/153)
 
     - > Extrinsics must not cause a panic in the runtime logic or else the system becomes vulnerable to attacks where users can trigger computational execution without any punishment.
 
