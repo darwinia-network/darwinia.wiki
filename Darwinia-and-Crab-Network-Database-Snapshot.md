@@ -1,4 +1,4 @@
-Darwinia provides the node database snapshot for node maintainers.
+Darwinia provides the node database snapshot for node maintainers. It enables 
 
 ## Available Snapshots
 
@@ -34,6 +34,13 @@ It's worth noting that `/path/to/chain-dir` depends on two factors: 1) the node 
 - Darwinia Network: `/data/chains/darwinia`
 - Crab Network:     `/data/chains/crab`
 
+3. Run the validator (optional):
+
+If you want to use the snapshot to initialize a validator node, please notice that the `--unsafe-pruning` and `--pruning=xxx` CLI options are required since the database format of the snapshots are not "archived". For example, run a darwinia validator:
+
+```bash
+darwinia --validator --unsafe-pruning --pruning=32768
+```
 
 ## Thanks To
 
