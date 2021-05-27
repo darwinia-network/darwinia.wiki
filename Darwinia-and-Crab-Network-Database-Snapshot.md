@@ -1,4 +1,4 @@
-Darwinia provides the node database snapshot for node maintainers. It enables 
+Darwinia provides the node database snapshots for node maintainers. It enables maintainers to download the latest snapshot, unarchive, and start a node instantly without syncing from block zero.
 
 ## Available Snapshots
 
