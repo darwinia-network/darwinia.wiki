@@ -3,7 +3,7 @@ Darwinia provides the node database snapshots for node maintainers. It enables m
 ## Available Snapshots
 
 - Darwinia Network: <https://snapshots.darwinia.network>
-- Crab Network: <https://crab.darwinia.network>
+- Crab Network: <https://snapshots.crab.network>
 
 The number in the file names indicates the block height of the snapshot. For example, the block number of snapshot `darwinia-3468533.tar.zst` is `3468533`.
 
@@ -24,7 +24,7 @@ The number in the file names indicates the block height of the snapshot. For exa
 
 2. Download the snapshot archive and extract:
 
-    Copy the snapshot archive URL from <https://snapshots.darwinia.network> (Darwinia Network) or <https://crab.darwinia.network> (Crab Network). Always choosing the latest snapshot with the highest block number is strongly recommended.
+    Copy the snapshot archive URL from <https://snapshots.darwinia.network> (Darwinia Network) or <https://snapshots.crab.network> (Crab Network). Always choosing the latest snapshot with the highest block number is strongly recommended.
 
     ```bash
     wget -c https://snapshots.darwinia.network/darwinia-xxxx.tar.zst # the snapshot URL
