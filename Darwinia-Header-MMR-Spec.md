@@ -33,9 +33,9 @@ fn bag_rhs_peaks(&self, mut rhs_peaks: Vec<T>) -> Result<Option<T>> {
 
 ```rhs_peaks``` here are retrieved by [get_peaks](https://github.com/nervosnetwork/merkle-mountain-range/blob/ea232474496bdf072d7de33297fd54f1ef8df599/src/helper.rs#L77) from left peak to right. rhs means right hand side.
 
-So if the peaks are [p1, p2, p3, p4, p5], the root will be ```MMRMerge(p1, MMRMerge(p2, MMRMerge(p3, MMRMerge(p4, p5)))))```
+So if the peaks are [p1, p2, p3, p4, p5], the root will be ```MMRMerge(MMRMerge(MMRMerge(MMRMerge(p5, p4), p3), p2), p1)```
 
-```merge(p4,p5) = hashing(scale_encode((p4, p5)))```
+```merge(p5,p4) = hashing(scale_encode((p5, p4)))```
 
 
 At last, for testing, here is some sample data written in rust in header mmr module, which can be used as reference.
