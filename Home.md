@@ -23,6 +23,9 @@ For general user documents, go to https://docs.darwinia.network/
 ### Darwinia Dependency Upgrade and Communication Convention
 [Upgrade and Communication Convention](https://github.com/darwinia-network/darwinia/wiki/Darwinia-Dependency-Upgrade-and-Communication-Convention)
 
+### Substrate Chain State Generate Tools
+[Substrate Chain State Generate Tools](https://github.com/darwinia-network/darwinia/wiki/Substrate-Chain-State-Generate-Tools)
+
 ## Spec Documents
 
 ### Shadow service
