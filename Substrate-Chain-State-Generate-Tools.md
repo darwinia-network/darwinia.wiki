@@ -26,3 +26,6 @@ Refer:
 a. [HardSpoon Discussions](https://github.com/darwinia-network/darwinia/issues/437)
 b. Currently the chunk fetch have a [bug](https://github.com/maxsam4/fork-off-substrate/pull/18) and does not seem to improve node side performance(current implementation still iterate over all storage keys?), only network bandwith for each rpc call can be split into chunks if enable it.
 
+5. Test runtime upgrade using `try-runtime`
+
+https://github.com/paritytech/substrate/tree/master/utils/frame/try-runtime
