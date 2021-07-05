@@ -41,7 +41,7 @@ The number in the file names indicates the block height of the snapshot. For exa
     If you want to use the snapshot to initialize a validator node, please notice that the node CLI options `--unsafe-pruning` and `--pruning=xxx` are required since the database format of the snapshots are not "archived". For example, to run a darwinia validator:
 
     ```bash
-    darwinia --validator --unsafe-pruning --pruning=32768
+    darwinia --validator --unsafe-pruning --pruning=15000
     ```
 
 ## Thanks To
