@@ -27,7 +27,7 @@ For general user documents, go to https://docs.darwinia.network/
 [Substrate Chain State Generate Tools](https://github.com/darwinia-network/darwinia/wiki/Substrate-Chain-State-Generate-Tools)
 
 ### How to do benchmark for Darwinia and Crab
-[Benchmark framework](https://github.com/darwinia-network/darwinia/pull/700)
+[Benchmark Framework](https://github.com/darwinia-network/darwinia/pull/700)
 
 ## Spec Documents
 
