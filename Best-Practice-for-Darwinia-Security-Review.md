@@ -41,3 +41,5 @@ They can be classified into the following categories:
 + G. Do not use Option in StorageIterator, [example](https://github.com/darwinia-network/darwinia-common/commit/05efcb7941c7914bccdb9aa32dfbd20d22b20962#diff-32ce5961608780655bf3e00b2cc07d59R274)
 
 + H. When some dispatch call want to some smart contract, should avoid possibilities of infinite loop, e.g. callback to some user defined contracts. Refer. https://github.com/darwinia-network/darwinia-common/issues/639
+
+References: https://github.com/ParityAsia/wiki-faq/blob/master/audit-checklist.md
