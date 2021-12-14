@@ -38,4 +38,4 @@ docker run -it --name crab \
 After these being executed, 9930 9940 will be bound in local machine and 9933 9944 in the mapping container will be retained.
 
 
-Use docker run -dit if you want to start the docker command in the background, and if you are using docker-compose given above, it is already started in the background. If you do not want to start in the background, execute `docker-compose up`, then it is not started in the background, the container will stop after Ctrl+C (edited).
+Use `docker run -dit` if you want to start the docker command in the background, and if you are using docker-compose given above, it is already started in the background. If you do not want to start in the background, execute `docker-compose up`, then it is not started in the background, the container will stop after Ctrl+C (edited).
