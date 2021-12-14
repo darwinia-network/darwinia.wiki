@@ -9,8 +9,6 @@ services:
       - 9930:9933
       - 9940:9944
     command:
-      - --base-path 
-      - /darwinia/data
       - --chain
       - crab-dev
       - --unsafe-ws-external
@@ -28,7 +26,6 @@ If you are directly using docker, can start with
 docker run -it --name crab \
   -p 9930:9933 -p 9940:9944 \
   quay.io/darwinia-network/darwinia:v0.11.7 \
-  --base-path /darwinia/data \
   --chain crab-dev \
   --alice \
   --unsafe-ws-external \
