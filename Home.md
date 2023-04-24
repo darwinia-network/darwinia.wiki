@@ -22,8 +22,3 @@ For general user documents, go to https://docs.darwinia.network/
 
 ### How to do benchmark for Darwinia and Crab
 [Benchmark Framework](https://github.com/darwinia-network/darwinia/pull/700)
-
-## Spec Documents
-
-### Darwinia Bridge Proposal
-[Darwinia Bridge Proposal](https://github.com/darwinia-network/darwinia/wiki/Darwinia-Bridge-Proposal)
