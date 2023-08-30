@@ -9,8 +9,6 @@ The number in the file names indicates the block height of the snapshot. For exa
 
 ## Usage
 
-> For Kubernetes users, please use [snapshot-init-container](https://github.com/darwinia-network/snapshot-init-container).
-
 1. Install [zstd](https://github.com/facebook/zstd):
 
     ```bash
