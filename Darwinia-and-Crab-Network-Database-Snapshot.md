@@ -5,7 +5,7 @@ Darwinia provides the node database snapshots for node maintainers. It enables m
 - Darwinia Network: <https://snapshots.darwinia.network>
 - Crab Network: <https://snapshots.crab.network>
 
-The number in the file names indicates the block height of the snapshot. For example, the block number of snapshot `darwinia-3468533.tar.zst` is `3468533`.
+The number in the file names indicates the block height of the snapshot. For example, the block number of snapshot `darwinia2-883924.tar.zst` is `3468533`.
 
 ## Usage
 
