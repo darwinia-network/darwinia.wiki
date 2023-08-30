@@ -26,7 +26,7 @@ The number in the file names indicates the block height of the snapshot. For exa
 
     ```bash
     wget -c https://snapshots.darwinia.network/darwinia-xxxx.tar.zst # the snapshot URL
-    tar xv --zstd -f darwinia-xxxx.tar.zst -C /path/to/chain-dir # Or tar xv -I zstd -f darwinia-xxxx.tar.zst -C /path/to/chain-dir
+    tar xv --zstd -f darwinia2-xxxx.tar.zst -C /path/to/chain-dir # Or tar xv -I zstd -f darwinia2-xxxx.tar.zst -C /path/to/chain-dir
     ```
 
     It's worth noting that `/path/to/chain-dir` depends on two factors: 1) the node CLI option `--base`; 2) the chain name. For example, assume with `--base /data`, the chain dirs for networks are:
