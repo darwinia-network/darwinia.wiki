@@ -22,7 +22,7 @@ The number in the file names indicates the block height of the snapshot. For exa
 
 2. Download the snapshot archive and extract:
 
-    Copy the snapshot archive URL from <https://snapshots.darwinia.network> (Darwinia Network) or <https://snapshots.crab.network> (Crab Network). Always choosing the latest snapshot with the highest block number is strongly recommended.
+    Copy the snapshot archive URL from <https://snapshots.darwinia.network> or <https://snapshots.crab.network>. Always choosing the latest snapshot with the highest block number is strongly recommended.
 
     ```bash
     wget -c https://snapshots.darwinia.network/darwinia-xxxx.tar.zst # the snapshot URL
