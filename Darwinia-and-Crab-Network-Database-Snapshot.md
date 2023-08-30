@@ -2,8 +2,8 @@ Darwinia provides the node database snapshots for node maintainers. It enables m
 
 ## Available Snapshots
 
-- Darwinia Network: <https://snapshots.darwinia.network>
-- Crab Network: <https://snapshots.crab.network>
+- Darwinia2 Network: <https://snapshots.darwinia.network>
+- Crab2 Network: <https://snapshots.crab.network>
 
 The number in the file names indicates the block height of the snapshot. For example, the block number of snapshot `darwinia2-883924.tar.zst` is `883924`.
 
@@ -30,7 +30,7 @@ The number in the file names indicates the block height of the snapshot. For exa
     ```
 
     It's worth noting that `/path/to/chain-dir` depends on two factors: 
-    * the node CLI option `--base`
+    * the node CLI option `--base`.
     * the chain name. 
 
     For example, assume with `--base /data`, the chain dirs for networks are:
