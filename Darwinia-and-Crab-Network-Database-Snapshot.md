@@ -30,13 +30,12 @@ The number in the file names indicates the block height of the snapshot. For exa
     ```
 
     It's worth noting that `/path/to/chain-dir` depends on two factors: 
-   * the node CLI option `--base`
-   * the chain name. 
+    * the node CLI option `--base`
+    * the chain name. 
 
-For example, assume with `--base /data`, the chain dirs for networks are:
-
-    - Darwinia Network: `/data/chains/darwinia`
-    - Crab Network:     `/data/chains/crab`
+    For example, assume with `--base /data`, the chain dirs for networks are:
+    * Darwinia Network: `/data/chains/darwinia2`
+    * Crab Network:     `/data/chains/crab2`
 
 ## Thanks To
 
